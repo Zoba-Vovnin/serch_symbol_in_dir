@@ -1,0 +1,5 @@
+PyQt5>=5.15.0
+python-docx>=0.8.11
+pypdf>=3.0.0
+openpyxl>=3.0.0
+pywin32>=306; sys_platform == 'win32'
